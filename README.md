@@ -3,6 +3,14 @@
 Projeto da disciplina de **Compiladores** — implementação do componente
 **"Gerador de TAC (Três Endereços)"** (Opção 6 da lista de projetos).
 
+## Autoria
+
+**Trabalho individual.**
+
+| Nome | Instituição | Curso | Disciplina |
+|---|---|---|---|
+| **Guilherme Romualdo** | Centro Universitário de Maceió — UNIMA | Ciência da Computação | Compiladores |
+
 A ferramenta recebe expressões aritméticas (com atribuições, precedência de
 operadores, parênteses e operador unário) e as traduz para **Código de Três
 Endereços** na forma de **Quádruplas** `(operador, arg1, arg2, resultado)`,
