@@ -1,0 +1,3 @@
+total = preco * quantidade - desconto;
+media = (n1 + n2 + n3) / 3;
+delta = b * b - 4 * a * c;
