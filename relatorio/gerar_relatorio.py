@@ -60,6 +60,14 @@ style_sub = ParagraphStyle(
     "Sub", parent=styles["Normal"], fontSize=11, alignment=TA_CENTER,
     textColor=colors.HexColor("#555555"), spaceAfter=18,
 )
+style_capa = ParagraphStyle(
+    "Capa", parent=styles["Normal"], fontSize=12, leading=16,
+    alignment=TA_CENTER, spaceAfter=2,
+)
+style_capa_titulo = ParagraphStyle(
+    "CapaTitulo", parent=styles["Normal"], fontSize=15, leading=20,
+    alignment=TA_CENTER, fontName="Helvetica-Bold",
+)
 style_h1 = ParagraphStyle(
     "H1", parent=styles["Heading1"], fontSize=15, leading=18,
     spaceBefore=14, spaceAfter=8, textColor=colors.HexColor("#1a3c6e"),
@@ -98,11 +106,37 @@ def build():
 
     elems = []
 
-    # ----------------------------------------------------------------- capa
+    # -------------------------------------------------------- capa (ABNT)
+    elems.append(Spacer(1, 0.5 * cm))
+    elems.append(P("CENTRO UNIVERSITÁRIO DE MACEIÓ — UNIMA", style_capa))
+    elems.append(P("CURSO DE GRADUAÇÃO EM CIÊNCIA DA COMPUTAÇÃO", style_capa))
+    elems.append(Spacer(1, 4 * cm))
+    elems.append(P("GUILHERME ROMUALDO", style_capa))
+    elems.append(Spacer(1, 4 * cm))
+    elems.append(P(
+        "GERADOR DE CÓDIGO DE TRÊS ENDEREÇOS (TAC):", style_capa_titulo))
+    elems.append(P(
+        "TRADUÇÃO DE EXPRESSÕES ARITMÉTICAS PARA QUÁDRUPLAS",
+        style_capa_titulo))
+    elems.append(Spacer(1, 1 * cm))
+    elems.append(P(
+        "Relatório técnico apresentado como requisito parcial da disciplina "
+        "de Compiladores, do Curso de Ciência da Computação do Centro "
+        "Universitário de Maceió — UNIMA.", style_capa))
+    elems.append(Spacer(1, 5 * cm))
+    elems.append(P("MACEIÓ", style_capa))
+    elems.append(P("2026", style_capa))
+    elems.append(PageBreak())
+
+    # ------------------------------------------------- cabecalho do relatorio
     elems.append(P("Relatório Técnico", style_titulo))
     elems.append(P("Gerador de Código de Três Endereços (TAC) — Quádruplas", style_sub))
     elems.append(P(
-        "Disciplina de Compiladores &mdash; Projeto: Componentes de Compiladores "
+        "<b>Aluno:</b> Guilherme Romualdo &nbsp;&bull;&nbsp; "
+        "<b>Disciplina:</b> Compiladores &nbsp;&bull;&nbsp; "
+        "<b>Instituição:</b> Centro Universitário de Maceió — UNIMA", style_body))
+    elems.append(P(
+        "<b>Projeto:</b> Componentes de Compiladores "
         "(Opção 6: Gerador de TAC / Três Endereços)", style_body))
     elems.append(Spacer(1, 0.3 * cm))
 
